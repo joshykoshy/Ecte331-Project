@@ -1,0 +1,46 @@
+2026-07-02 22:07:24 > -- drone navigation system starting --
+2026-07-02 22:07:24 > baseline=100, range=11, rounds=15
+2026-07-02 22:07:24 > log file: log_7221.txt
+2026-07-02 22:07:24 > --- round 1 ---
+2026-07-02 22:07:24 > sensor A: reading = 101
+2026-07-02 22:07:24 > sensor B: failed - B sensor malfunction
+2026-07-02 22:07:24 > sensor C: reading = 101
+2026-07-02 22:07:24 > sensors A and C agree on 101
+2026-07-02 22:07:24 > decided altitude: 101
+2026-07-02 22:07:24 > system ok
+2026-07-02 22:07:24 > ---
+2026-07-02 22:07:24 > --- round 2 ---
+2026-07-02 22:07:24 > sensor A: corrupted reading -34 (outside 0-200)
+2026-07-02 22:07:24 > sensor B: reading = 100
+2026-07-02 22:07:24 > sensor C: reading = 106
+2026-07-02 22:07:24 > two valid readings but they differ (B=100, C=106)
+2026-07-02 22:07:24 > no majority found, reliability failure #1
+2026-07-02 22:07:24 > falling back to previous altitude: 101
+2026-07-02 22:07:24 > ---
+2026-07-02 22:07:24 > --- round 3 ---
+2026-07-02 22:07:24 > sensor A: reading = 108
+2026-07-02 22:07:24 > sensor B: reading = 108
+2026-07-02 22:07:24 > sensor C: failed - C sensor malfunction
+2026-07-02 22:07:24 > sensors A and B agree on 108
+2026-07-02 22:07:24 > decided altitude: 108
+2026-07-02 22:07:24 > system ok
+2026-07-02 22:07:24 > ---
+2026-07-02 22:07:24 > --- round 4 ---
+2026-07-02 22:07:24 > sensor A: reading = 101
+2026-07-02 22:07:24 > sensor B: reading = 110
+2026-07-02 22:07:24 > sensor C: failed - C sensor malfunction
+2026-07-02 22:07:24 > two valid readings but they differ (A=101, B=110)
+2026-07-02 22:07:24 > no majority found, reliability failure #1
+2026-07-02 22:07:24 > falling back to previous altitude: 108
+2026-07-02 22:07:24 > ---
+2026-07-02 22:07:24 > --- round 5 ---
+2026-07-02 22:07:24 > sensor A: reading = 106
+2026-07-02 22:07:24 > sensor B: reading = 105
+2026-07-02 22:07:24 > sensor C: reading = 103
+2026-07-02 22:07:24 > all readings differ (A=106, B=105, C=103)
+2026-07-02 22:07:24 > no majority found, reliability failure #2
+2026-07-02 22:07:24 > *** safe mode activated ***
+2026-07-02 22:07:24 > reason: two consecutive failures, system unreliable
+2026-07-02 22:07:24 > drone is halting operations
+2026-07-02 22:07:24 > *** system stopped ***
+2026-07-02 22:07:24 > -- log ended --

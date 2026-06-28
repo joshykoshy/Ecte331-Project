@@ -1,0 +1,38 @@
+2026-07-02 21:45:27 > -- drone navigation system starting --
+2026-07-02 21:45:27 > baseline=100, range=11, rounds=15
+2026-07-02 21:45:27 > log file: log_2130.txt
+2026-07-02 21:45:27 > --- round 1 ---
+2026-07-02 21:45:27 > sensor A: reading = 101
+2026-07-02 21:45:27 > sensor B: reading = 105
+2026-07-02 21:45:27 > sensor C: failed - C sensor malfunction
+2026-07-02 21:45:27 > two valid readings but they differ (A=101, B=105)
+2026-07-02 21:45:27 > no majority found, reliability failure #1
+2026-07-02 21:45:27 > falling back to previous altitude: 100
+2026-07-02 21:45:27 > ---
+2026-07-02 21:45:27 > --- round 2 ---
+2026-07-02 21:45:27 > sensor A: reading = 109
+2026-07-02 21:45:27 > sensor B: reading = 109
+2026-07-02 21:45:27 > sensor C: reading = 104
+2026-07-02 21:45:27 > sensors A and B agree on 109, outlier: sensor C (had 104)
+2026-07-02 21:45:27 > decided altitude: 109
+2026-07-02 21:45:27 > system ok
+2026-07-02 21:45:27 > ---
+2026-07-02 21:45:27 > --- round 3 ---
+2026-07-02 21:45:27 > sensor A: reading = 100
+2026-07-02 21:45:27 > sensor B: failed - B sensor malfunction
+2026-07-02 21:45:27 > sensor C: reading = 101
+2026-07-02 21:45:27 > two valid readings but they differ (A=100, C=101)
+2026-07-02 21:45:27 > no majority found, reliability failure #1
+2026-07-02 21:45:27 > falling back to previous altitude: 109
+2026-07-02 21:45:27 > ---
+2026-07-02 21:45:27 > --- round 4 ---
+2026-07-02 21:45:27 > sensor A: reading = 101
+2026-07-02 21:45:27 > sensor B: reading = 105
+2026-07-02 21:45:27 > sensor C: reading = 104
+2026-07-02 21:45:27 > all readings differ (A=101, B=105, C=104)
+2026-07-02 21:45:27 > no majority found, reliability failure #2
+2026-07-02 21:45:27 > *** safe mode activated ***
+2026-07-02 21:45:27 > reason: two consecutive failures, system unreliable
+2026-07-02 21:45:27 > drone is halting operations
+2026-07-02 21:45:27 > *** system stopped ***
+2026-07-02 21:45:27 > -- log ended --
