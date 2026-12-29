@@ -1,62 +1,22 @@
-\# Real-Time Robotic Arm Controller with Priority Management
+# Real-time robotic arm controller
 
+ECTE331, Real-Time Embedded Systems, UOWD, Spring 2026
 
+I built this multi-threaded simulation of a robotic arm controller to show a classic real-time bug, priority inversion:
+an urgent task gets stuck behind a less important one. It then shows two fixes, priority inheritance and priority ceiling.
 
-ECTE331 – Real-time Embedded Systems | UOWD Spring 2026
+I used standard Java in Eclipse because JamaicaVM, a real-time Java, was not available. A standard JVM does not
+guarantee real-time timing, so the program is set up to make the effect easy to see.
 
+## How to run
 
+Import the folder into Eclipse as a Java project and run any of these as a Java application:
 
-\## Overview
+- `Task1_BasicDemo.java`: basic threads, no synchronisation
+- `Task2_SynchronizedDemo.java`: synchronised access to a shared resource
+- `Task3_PriorityInversionDemo.java`: priority inversion
+- `Task4_PriorityInheritanceDemo.java`: priority inheritance
+- `Task5_PriorityCeilingDemo.java`: priority ceiling
+- `Task6_PerformanceEvaluation.java`: runs all three scenarios five times each, prints a summary table and saves charts to `results/`
 
-Multi-threaded simulation of a robotic arm controller demonstrating thread
-
-scheduling, mutual exclusion, priority inversion, and its mitigation via
-
-priority inheritance and priority ceiling protocols.
-
-
-
-\*\*Note:\*\* This implementation uses standard Java (tested in Eclipse) rather
-
-than JamaicaVM, which was unavailable. See Section 2 of the report for the
-
-design compromises made to reliably demonstrate real-time behaviour on a
-
-standard JVM.
-
-
-
-\## How to run
-
-Each task has its own entry point. Import into Eclipse as a Java project
-
-and run any of the following as a Java Application:
-
-\- `Task1\_BasicDemo.java` — basic threads, no synchronization
-
-\- `Task2\_SynchronizedDemo.java` — synchronized resource access
-
-\- `Task3\_PriorityInversionDemo.java` — priority inversion demonstration
-
-\- `Task4\_PriorityInheritanceDemo.java` — priority inheritance protocol
-
-\- `Task5\_PriorityCeilingDemo.java` — priority ceiling protocol
-
-\- `Task6\_PerformanceEvaluation.java` — runs all 3 scenarios, 5 trials each,
-
-&#x20; outputs a summary table and saves chart PNGs to `results/`
-
-
-
-\## Results
-
-See `results/` for performance comparison charts, `report/` for the full
-
-report, and `doc/` for generated JavaDoc.
-
-
-
-\## Video demonstration
-
-
-
+The charts are in `results/` and the generated JavaDoc is in `doc/`.

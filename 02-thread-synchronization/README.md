@@ -2,7 +2,7 @@
 
 **ECTE331 – Project Part B, Problem 2**
 
-A Java application demonstrating thread synchronisation using semaphores. Two cooperating threads (Thread A and Thread B) execute a sequence of dependent functions that share access to integer variables, with proper synchronisation enforced via `java.util.concurrent.Semaphore`.
+I wrote this Java program to show how two threads can wait for each other's results using semaphores. The threads (Thread A and Thread B) run a sequence of dependent functions that share access to integer variables, with proper synchronisation enforced via `java.util.concurrent.Semaphore`.
 
 ---
 

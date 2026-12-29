@@ -1,7 +1,7 @@
 # Part 1: Fault-Tolerant Autonomous Drone Navigation System
 
 ## Overview
-A Java simulation of a fault-tolerant drone altitude estimation system using Triple Modular Redundancy (TMR) and majority voting with three redundant sensors.
+I wrote this Java simulation of a drone that measures its altitude with three sensors. If one sensor fails or gives a wrong reading, the other two outvote it. This is called Triple Modular Redundancy (TMR).
 
 ## Structure
 - `src/` — Java source files (package: drone.nav)
